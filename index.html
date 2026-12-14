@@ -4,8 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#17362d">
-  <title>RoamTrip — Your world. Your route.</title>
-  <meta name="description" content="RoamTrip brings trip planning, live travel intelligence, photography guidance, documents and memories into one calm travel companion.">
+  <title>RoamTrip — Travel Planner &amp; Photography Companion for iOS &amp; Android</title>
+  <meta name="description" content="Now live on iOS and Android. RoamTrip brings trip planning, live travel intelligence, sun &amp; moon photography tools, secure documents, and printed Trip Books into one calm companion.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://roamtrip.mobile/">
+  <meta property="og:title" content="RoamTrip — Your world. Your route.">
+  <meta property="og:description" content="Now live on iOS &amp; Android. Trip planning, 10-module live travel intelligence, RT-Frame photography light tracking, offline maps, and printed Trip Books.">
+  <meta property="og:image" content="https://roamtrip.mobile/assets/hero-colosseum.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/roamtrip-icon-dark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
@@ -24,40 +31,80 @@
       <a href="#intelligence">Intelligence</a>
       <a href="#scout">Scout</a>
       <a href="#frame">RT-Frame</a>
-      <a href="#memory">Memories</a>
+      <a href="#plans">Free &amp; Pro</a>
     </nav>
-    <div class="header-tools" aria-label="RoamTrip portals">
-      <a class="portal-link" href="https://scout.roamtrip.mobile" target="_blank" rel="noopener noreferrer">Scout login <span>↗</span></a>
-      <a class="portal-link" href="https://admin.roamtrip.mobile" target="_blank" rel="noopener noreferrer">Admin <span>↗</span></a>
-      <a class="header-cta" href="#launch">Get the app</a>
+    <div class="header-tools" aria-label="RoamTrip actions">
+      <a class="portal-link" href="https://scout.roamtrip.mobile" target="_blank" rel="noopener noreferrer">Web Scout <span>↗</span></a>
+      <a class="header-cta" href="#launch">Download Free</a>
     </div>
   </header>
 
   <main>
     <section class="hero">
-      <div class="hero-copy reveal">
-        <p class="kicker">THE TRAVEL COMPANION / 2026</p>
-        <h1>Your world.<br><em>Your route.</em></h1>
-        <p class="hero-deck">Plan less. Notice more. RoamTrip keeps the useful parts of travel together — then gets out of the way.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#smart">Explore RoamTrip</a>
-          <a class="text-link" href="#story">See the full journey <span>↓</span></a>
+      <div class="hero-copy">
+        <div class="live-pill">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>NOW LIVE ON IOS &amp; ANDROID</span>
         </div>
+        <h1>Your world.<br><em>Your route.</em></h1>
+        <p class="hero-deck">The travel companion built for people who travel with a camera. Live flight &amp; safety intelligence, sun and moon light tracking, offline maps, shared crew itineraries, and printed Trip Books — in one calm app.</p>
+
+        <div class="hero-stores" aria-label="Download RoamTrip">
+          <a class="store-btn store-btn-dark" href="https://apps.apple.com/app/roamtrip-travel-photo/id6818414227" target="_blank" rel="noopener noreferrer">
+            <svg class="store-svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+            <span><small>DOWNLOAD ON THE</small><strong>App Store</strong></span>
+          </a>
+          <a class="store-btn store-btn-outline" href="https://play.google.com/store/apps/details?id=com.wesmcgregor.roamtripmobile" target="_blank" rel="noopener noreferrer">
+            <svg class="store-svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg>
+            <span><small>GET IT ON</small><strong>Google Play</strong></span>
+          </a>
+        </div>
+
+        <div class="hero-subactions">
+          <span class="hero-note">Free to start · Optional Pro</span>
+          <a class="text-link" href="#story">See how it works <span>↓</span></a>
+        </div>
+
         <div class="hero-meta">
-          <div><strong>PLAN</strong><span>Trips, packing, documents</span></div>
-          <div><strong>ROAM</strong><span>Live context, Scout, light</span></div>
-          <div><strong>KEEP</strong><span>Maps, journals, albums</span></div>
+          <div><strong>PLAN</strong><span>Itineraries, packing, email booking sync</span></div>
+          <div><strong>ROAM</strong><span>10 live signals, Scout, RT-Frame light</span></div>
+          <div><strong>KEEP</strong><span>Maps, journals, printed A5 Trip Books</span></div>
         </div>
       </div>
 
       <div class="hero-visual">
         <div class="hero-image" role="img" aria-label="The Colosseum at blue hour"></div>
+        <div class="hero-signal-chip" aria-hidden="true">
+          <span class="chip-dot"></span>
+          <span>GOLDEN HOUR 19:43 · CLEAR LINE OF LIGHT</span>
+        </div>
         <div class="hero-image-caption">
           <span>ROME</span><span>41.8902° N</span><span>12.4922° E</span>
         </div>
-        <figure class="phone hero-phone reveal" aria-label="RoamTrip upcoming trip screen">
+        <figure class="phone hero-phone" aria-label="RoamTrip Field Desk upcoming trip screen">
           <img src="assets/upcoming.jpg" alt="RoamTrip field desk showing upcoming trips and the live journey signal">
         </figure>
+      </div>
+    </section>
+
+    <section class="signal-marquee" aria-label="RoamTrip highlights">
+      <div class="marquee-track">
+        <span>IOS &amp; ANDROID LIVE</span><b>·</b>
+        <span>10 INTELLIGENCE MODULES</span><b>·</b>
+        <span>SUN &amp; MOON ARCS</span><b>·</b>
+        <span>TERRAIN LINE-OF-SIGHT</span><b>·</b>
+        <span>OFFLINE MAPS &amp; AUDIO PHRASES</span><b>·</b>
+        <span>BIOMETRIC DOCUMENT VAULT</span><b>·</b>
+        <span>SHARED CREW ITINERARIES</span><b>·</b>
+        <span>PRINTED A5 TRIP BOOKS</span><b>·</b>
+        <span>IOS &amp; ANDROID LIVE</span><b>·</b>
+        <span>10 INTELLIGENCE MODULES</span><b>·</b>
+        <span>SUN &amp; MOON ARCS</span><b>·</b>
+        <span>TERRAIN LINE-OF-SIGHT</span><b>·</b>
+        <span>OFFLINE MAPS &amp; AUDIO PHRASES</span><b>·</b>
+        <span>BIOMETRIC DOCUMENT VAULT</span><b>·</b>
+        <span>SHARED CREW ITINERARIES</span><b>·</b>
+        <span>PRINTED A5 TRIP BOOKS</span><b>·</b>
       </div>
     </section>
 
@@ -66,12 +113,24 @@
       <div class="statement-grid">
         <h2 class="display reveal">Travel should feel like<br><em>being there.</em></h2>
         <div class="statement-copy reveal">
-          <p>RoamTrip is built around the whole journey: what you need before you leave, what matters while you are moving, and what you want to keep when you come home.</p>
-          <p>One calm place for the practical stuff. More room for the actual trip.</p>
+          <p>Most trips splinter across six apps: spreadsheets for plans, flight trackers, weather forecasts, sun calculators, notes, and a messy camera roll.</p>
+          <p>RoamTrip pulls the whole arc together — before you leave, while you are moving, and long after you get home — then gets out of the way.</p>
         </div>
       </div>
+      <div class="proof-stats reveal" aria-label="At a glance">
+        <div><strong>10</strong><span>Independent live intelligence modules</span></div>
+        <div><strong>24H</strong><span>Sun, moon &amp; shadow light path on map</span></div>
+        <div><strong>100%</strong><span>Offline-ready maps, vault &amp; audio phrases</span></div>
+        <div><strong>A5</strong><span>Print-ready hardcover &amp; softcover Trip Books</span></div>
+      </div>
       <div class="pill-row reveal" aria-label="RoamTrip feature categories">
-        <span>Upcoming trips</span><span>Live intelligence</span><span>Nearby discovery</span><span>Photography</span><span>Packing</span><span>Documents</span><span>Trip books</span>
+        <a href="#smart">Live Trip Briefings</a>
+        <a href="#intelligence">10-Module Intelligence Hub</a>
+        <a href="#scout">Nearby Scan &amp; Web Scout</a>
+        <a href="#frame">RT-Frame Light &amp; Terrain</a>
+        <a href="#practical">Packing &amp; Biometric Vault</a>
+        <a href="#road">Crew, Spending &amp; Offline</a>
+        <a href="#memory">Printed Trip Books</a>
       </div>
     </section>
 
@@ -79,39 +138,81 @@
       <div class="smart-copy reveal">
         <p class="kicker orange">RT-SMART / YOUR TRIP AT A GLANCE</p>
         <h2 class="display pale">Know what matters.<br><em>Skip the noise.</em></h2>
-        <p class="muted-light">Your upcoming trip becomes a live travel surface — plans, transport, local context and photography cues where you naturally look for them.</p>
+        <p class="muted-light">Your upcoming trip turns into a live Field Desk — morning briefings, weather &amp; wind, golden hour timing, nearby cafés, and transport details surfaced right where you look.</p>
         <div class="feature-points">
-          <span><b>01</b> The trip you are about to take</span>
-          <span><b>02</b> Nearby places worth knowing about</span>
-          <span><b>03</b> Transport and timing without the hunt</span>
+          <div class="feature-point"><b>01</b><div><strong>Live Trip Briefings</strong> — AI-powered morning summaries, golden hour heads-ups, and destination safety cues.</div></div>
+          <div class="feature-point"><b>02</b><div><strong>Email Booking Sync</strong> — Forward flight and hotel confirmations to your personal RoamTrip address to build your itinerary automatically.</div></div>
+          <div class="feature-point"><b>03</b><div><strong>Dreams to Departure</strong> — Save bucket-list places in Dreams and turn them into full multi-leg routes whenever you are ready.</div></div>
         </div>
       </div>
       <div class="smart-stage reveal">
         <figure class="phone phone-tall">
-          <img src="assets/briefing.jpg" alt="RoamTrip live trip briefing with weather, golden hour and a nearby café">
+          <img src="assets/briefing.jpg" alt="RoamTrip live trip briefing with weather, golden hour, wind, sun cycle and nearby café">
         </figure>
         <div class="plane-card">
           <img src="assets/plane.jpg" alt="Aircraft wing above clouds">
-          <div><span>TRANSPORT</span><strong>Keep the moving parts together.</strong></div>
+          <div>
+            <span>TRANSPORT &amp; TIMING</span>
+            <strong>Flights, trains, ferries &amp; drives — mapped as one route.</strong>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="intelligence-section" id="intelligence">
       <div class="intelligence-copy reveal">
-        <p class="kicker orange">INTELLIGENCE HUB / YOU CHOOSE THE SIGNAL</p>
+        <p class="kicker orange">INTELLIGENCE HUB / 10 MODULES · YOU CHOOSE THE SIGNAL</p>
         <h2 class="display pale">The right information.<br><em>Before you need it.</em></h2>
-        <p class="muted-light intelligence-deck">RoamTrip brings the moving parts of a trip into one place, then lets you decide what deserves your attention and what can stay quiet.</p>
+        <p class="muted-light intelligence-deck">Every module has two independent switches: <strong>INFO</strong> feeds your dashboard quietly, while <strong>ALERTS</strong> decides what is urgent enough to notify you. Tap any module below to preview both.</p>
 
-        <div class="intel-modules" aria-label="RoamTrip Intelligence modules">
-          <div><span>01</span><strong>Flights</strong><small>Status, gate &amp; departure times</small></div>
-          <div><span>02</span><strong>Check-In</strong><small>Online check-in window &amp; countdown</small></div>
-          <div><span>03</span><strong>Stays</strong><small>Check-in countdown &amp; booking intel</small></div>
-          <div><span>04</span><strong>Events</strong><small>Today &amp; tomorrow reminders</small></div>
-          <div><span>05</span><strong>Weather</strong><small>Live conditions &amp; forecasts</small></div>
-          <div><span>06</span><strong>Safety</strong><small>Area risk &amp; safety index</small></div>
-          <div><span>07</span><strong>Photo Assist</strong><small>Light quality &amp; golden hour</small></div>
-          <div><span>08</span><strong>Destination Intel</strong><small>Language, emergency numbers &amp; currency</small></div>
+        <div class="intel-modules" role="tablist" aria-label="RoamTrip 10 Intelligence modules">
+          <button type="button" class="intel-btn active" role="tab" aria-selected="true" data-intel="flights">
+            <span>01</span><strong>Flights</strong><small>Status, gate &amp; departure times</small>
+          </button>
+          <button type="button" class="intel-btn" role="tab" aria-selected="false" data-intel="checkin">
+            <span>02</span><strong>Check-In</strong><small>Online check-in window &amp; countdown</small>
+          </button>
+          <button type="button" class="intel-btn" role="tab" aria-selected="false" data-intel="stays">
+            <span>03</span><strong>Stays</strong><small>Check-in countdown &amp; booking intel</small>
+          </button>
+          <button type="button" class="intel-btn" role="tab" aria-selected="false" data-intel="events">
+            <span>04</span><strong>Events</strong><small>Today &amp; tomorrow reminders</small>
+          </button>
+          <button type="button" class="intel-btn" role="tab" aria-selected="false" data-intel="weather">
+            <span>05</span><strong>Weather</strong><small>Live conditions &amp; clothing advice</small>
+          </button>
+          <button type="button" class="intel-btn" role="tab" aria-selected="false" data-intel="safety">
+            <span>06</span><strong>Safety</strong><small>Area risk, disasters &amp; safety index</small>
+          </button>
+          <button type="button" class="intel-btn" role="tab" aria-selected="false" data-intel="photo">
+            <span>07</span><strong>Photo Assist</strong><small>Light quality, gear &amp; golden hour</small>
+          </button>
+          <button type="button" class="intel-btn" role="tab" aria-selected="false" data-intel="valley">
+            <span>08</span><strong>Valley Mode</strong><small>ECMWF mountain &amp; altitude weather</small>
+          </button>
+          <button type="button" class="intel-btn" role="tab" aria-selected="false" data-intel="destination">
+            <span>09</span><strong>Destination Intel</strong><small>Language, emergency numbers &amp; currency</small>
+          </button>
+          <button type="button" class="intel-btn" role="tab" aria-selected="false" data-intel="discovery">
+            <span>10</span><strong>Event Discovery</strong><small>Local gigs &amp; events matching your gaps</small>
+          </button>
+        </div>
+
+        <div class="intel-preview" aria-live="polite">
+          <div class="intel-preview-head">
+            <span class="micro orange" id="intel-badge">01 / FLIGHTS</span>
+            <span class="intel-tier" id="intel-tier">INCLUDED FREE</span>
+          </div>
+          <div class="intel-preview-grid">
+            <div class="intel-card">
+              <span class="pill-tag pill-info">INFO FEED</span>
+              <p id="intel-info-text">Shows live flight status, terminal, gate, aircraft info, and countdown directly on your trip dashboard.</p>
+            </div>
+            <div class="intel-card">
+              <span class="pill-tag pill-alert">ALERT TRIGGER</span>
+              <p id="intel-alert-text">Pings you immediately if your departure shifts, boarding gate changes, or delays affect connections.</p>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -119,77 +220,105 @@
         <div class="intel-orbit intel-orbit-one" aria-hidden="true"></div>
         <div class="intel-orbit intel-orbit-two" aria-hidden="true"></div>
         <figure class="phone intelligence-phone">
-          <img src="assets/intelligence.jpg" alt="RoamTrip Intelligence Hub showing modules for flights, check-in, stays, events, weather, safety, photo assist, valley mode and destination intelligence">
+          <img src="assets/intelligence.jpg" alt="RoamTrip Intelligence Hub showing independent INFO and ALERTS toggles across 10 modules">
         </figure>
         <div class="intel-callout intel-callout-left">
-          <span class="micro">INFO</span>
+          <span class="micro">INFO TOGGLE</span>
           <strong>What matters now.</strong>
-          <p>Turn travel data into useful context without hunting through different apps.</p>
+          <p>Keep live feeds visible on your Field Desk without a single buzz in your pocket.</p>
         </div>
         <div class="intel-callout intel-callout-right">
-          <span class="micro">ALERTS</span>
-          <strong>Only when you want them.</strong>
-          <p>Choose which parts of the journey are allowed to interrupt you.</p>
+          <span class="micro">ALERTS TOGGLE</span>
+          <strong>Only when urgent.</strong>
+          <p>Decide per module which signals earn permission to interrupt your trip.</p>
         </div>
       </div>
     </section>
 
     <section class="scout-section" id="scout">
       <div class="scout-head reveal">
-        <p class="section-no">02 / SCOUT</p>
+        <p class="section-no">02 / SCOUT &amp; DISCOVER</p>
         <h2 class="display">Look around.<br><em>There is more here.</em></h2>
-        <p>Scan what is nearby, switch between the kinds of places you care about, and turn a blank patch of map into a reason to wander.</p>
+        <p>Scan what is within 1 km, 5 km, or 10 km with walking and driving times — then scout remote photo locations from your desktop with <strong>RoamTrip Scout</strong> and sync pins straight to your phone.</p>
       </div>
       <div class="scout-stage">
         <figure class="phone scout-phone reveal">
-          <img src="assets/scout.jpg" alt="RoamTrip Nearby Scan listing cafés and nature spots within 1 km">
+          <img src="assets/scout.jpg" alt="RoamTrip Nearby Scan listing local cafés, dining and nature spots within 1 km">
         </figure>
-        <div class="scout-labels reveal" aria-label="Scout categories">
-          <span class="dot orange-dot">DINING</span>
-          <span class="dot sage-dot">BAR</span>
-          <span class="dot blue-dot">CULTURAL</span>
-          <span class="dot green-dot">NATURE</span>
-          <span class="dot ochre-dot">ACTIVITY</span>
-        </div>
-        <div class="scout-note reveal">
-          <span class="micro">SCOUT / ROME</span>
-          <strong>38 places found.</strong>
-          <p>Not a booking engine. A better sense of what is around you.</p>
+
+        <div class="scout-panel reveal">
+          <div class="scout-labels" role="tablist" aria-label="Filter Scout categories">
+            <span class="scout-panel-label">TAP A CATEGORY</span>
+            <button type="button" class="dot-btn orange-dot active" data-scout="dining">DINING</button>
+            <button type="button" class="dot-btn sage-dot" data-scout="bar">BAR</button>
+            <button type="button" class="dot-btn blue-dot" data-scout="cultural">CULTURAL</button>
+            <button type="button" class="dot-btn green-dot" data-scout="nature">NATURE</button>
+            <button type="button" class="dot-btn ochre-dot" data-scout="activity">ACTIVITY</button>
+          </div>
+
+          <div class="scout-note" aria-live="polite">
+            <span class="micro" id="scout-kicker">NEARBY SCAN · 1 KM RADIUS</span>
+            <strong id="scout-headline">19 places found nearby.</strong>
+            <p id="scout-desc">Local cafés, bakeries, and coastal spots ranked by distance — with walking times and one-tap directions. Not a booking engine. A better sense of where you actually are.</p>
+            <div class="scout-companion">
+              <span>PLANNING ON DESKTOP?</span>
+              <a href="https://scout.roamtrip.mobile" target="_blank" rel="noopener noreferrer">Open RoamTrip Web Scout ↗</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="frame-section" id="frame">
+    <section class="frame-section" id="frame" data-light="golden">
+      <div class="frame-glow" aria-hidden="true"></div>
       <div class="frame-title reveal">
         <p class="kicker orange">RT-FRAME / PHOTOGRAPHY MODE</p>
         <h2 class="display pale">See the light<br><em>before it arrives.</em></h2>
-        <p class="muted-light">Real-time sun position, golden and blue hour windows, shadow direction and a full-day light arc — centred on where you are shooting.</p>
+        <p class="muted-light">Built for people who travel with a camera. Plot sun and moon paths on the map, check whether a mountain ridge blocks sunset, and scout compositions remotely — even without an active trip.</p>
       </div>
+
+      <div class="light-lab reveal" aria-label="Interactive RT-Frame light preview">
+        <div class="light-lab-controls" role="tablist" aria-label="Select light window">
+          <button type="button" class="light-tab" data-phase="blue-am" role="tab" aria-selected="false">DAWN BLUE</button>
+          <button type="button" class="light-tab" data-phase="sunrise" role="tab" aria-selected="false">SUNRISE</button>
+          <button type="button" class="light-tab active" data-phase="golden" role="tab" aria-selected="true">GOLDEN HOUR</button>
+          <button type="button" class="light-tab" data-phase="shadow" role="tab" aria-selected="false">SHADOW LINE</button>
+          <button type="button" class="light-tab" data-phase="astro" role="tab" aria-selected="false">MOON &amp; ASTRO</button>
+        </div>
+        <div class="light-lab-readout" aria-live="polite">
+          <div class="light-metric"><small>WINDOW</small><strong id="light-time">19:12 – 19:43</strong></div>
+          <div class="light-metric"><small>AZIMUTH / ELEV</small><strong id="light-az">255° · 1.5°</strong></div>
+          <div class="light-metric"><small>LINE OF SIGHT</small><strong id="light-los">CLEAR · RIDGE 0.0°</strong></div>
+          <div class="light-metric light-metric-wide"><small>FIELD CUE</small><span id="light-cue">Warm directional cross-light across coastal ridges. Ideal for long-lens silhouettes and backlit water.</span></div>
+        </div>
+      </div>
+
       <div class="frame-grid">
         <figure class="phone frame-main reveal">
-          <img src="assets/frame-rome.jpg" alt="RT-Frame photo mode showing sun and moon paths, golden and blue hour and line of sight">
+          <img src="assets/frame-rome.jpg" alt="RT-Frame photo mode showing sun and moon paths, 19:33 Elite light quality, and terrain line of sight">
         </figure>
         <figure class="phone frame-night reveal">
-          <img src="assets/frame-night.jpg" alt="RoamTrip Photography Desk with Photo Mode and Nearby Scan">
+          <img src="assets/frame-night.jpg" alt="RoamTrip Photography Desk with Photo Mode, Nearby Scan and Gallery">
         </figure>
         <div class="frame-facts reveal">
           <p class="micro">A PHOTOGRAPHER'S TOOL</p>
           <ul>
-            <li>Golden + blue hour windows</li>
-            <li>Live azimuth + elevation</li>
-            <li>Shadow direction</li>
-            <li>Scout compositions remotely</li>
-            <li>Light quality from Elite to Astro</li>
+            <li>24-hour sun &amp; moon arcs mapped over terrain</li>
+            <li>Terrain line-of-sight — know if that ridge hides sunset</li>
+            <li>Set shooting spot + subject pin to preview light angle</li>
+            <li>Live azimuth, elevation &amp; shadow direction</li>
+            <li>Save scout pins &amp; offline maps for remote shoots</li>
+            <li>Works standalone, with or without an active trip</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section class="practical-section">
+    <section class="practical-section" id="practical">
       <div class="practical-intro reveal">
         <p class="section-no">03 / THE PRACTICAL STUFF</p>
         <h2 class="display">Useful can still<br><em>feel beautiful.</em></h2>
-        <p>RoamTrip keeps the admin quiet: what to pack, what to carry, and where your travel documents live.</p>
+        <p>RoamTrip keeps the admin quiet: tailored pack lists, offline tickets, and a biometrically locked document vault right where your trip lives.</p>
       </div>
 
       <div class="practical-grid">
@@ -197,7 +326,7 @@
           <div class="card-copy">
             <span class="micro orange">PACK LISTS</span>
             <h3>Start with the trip you are actually taking.</h3>
-            <p>Load a template for essentials, beach, hiking, city travel, photography and more — then make it yours.</p>
+            <p>Load a ready-made template for essentials, beach, hiking, city travel, photography gear, and more — then check items off as you pack.</p>
           </div>
           <div class="duo-phones">
             <figure class="phone mini-phone"><img src="assets/pack-list.jpg" alt="RoamTrip pack list"></figure>
@@ -209,7 +338,7 @@
           <div class="card-copy">
             <span class="micro sage-text">SECURE VAULT</span>
             <h3>Your documents, where your trip already lives.</h3>
-            <p>Identity records and travel credentials can sit behind biometric authentication, with offline access when connection is the last thing you want to rely on.</p>
+            <p>Keep boarding passes, hotel confirmations, and insurance behind Face ID, Touch ID, or PIN — with offline access and a separately locked Identity Vault (Pro) for passports and IDs.</p>
           </div>
           <div class="duo-phones">
             <figure class="phone mini-phone"><img src="assets/vault-entry.jpg" alt="RoamTrip Secure Vault authentication screen"></figure>
@@ -219,20 +348,99 @@
       </div>
     </section>
 
+    <section class="road-section" id="road">
+      <div class="road-head reveal">
+        <p class="section-no">04 / BUILT FOR THE ROAD</p>
+        <h2 class="display">Every detail that matters<br><em>once you land.</em></h2>
+      </div>
+      <div class="road-grid">
+        <article class="road-card reveal">
+          <span class="road-num">01</span>
+          <h3>Travel Together</h3>
+          <p>Share any trip with a quick invite code. Companions follow the full itinerary for free, or collaborate live on stays, events, and expenses with Pro.</p>
+        </article>
+        <article class="road-card reveal">
+          <span class="road-num">02</span>
+          <h3>Multi-Currency Spending</h3>
+          <p>Log expenses in any local currency by category, track trip totals and who paid for what, and export a clean PDF summary with Pro.</p>
+        </article>
+        <article class="road-card reveal">
+          <span class="road-num">03</span>
+          <h3>Offline When Signal Drops</h3>
+          <p>Download offline maps for your trip, hotel, or remote shoot spots — plus offline audio phrases, emergency numbers, and local dialling codes.</p>
+        </article>
+        <article class="road-card reveal">
+          <span class="road-num">04</span>
+          <h3>Camera-First Photo Sync</h3>
+          <p>Import shots from your phone or dedicated camera and RoamTrip automatically sorts them onto the exact day of your trip using capture timestamps.</p>
+        </article>
+      </div>
+    </section>
+
     <section class="memory-section" id="memory">
       <div class="memory-copy reveal">
         <p class="kicker">TRIP MEMORY / AFTER THE FLIGHT HOME</p>
         <h2 class="display">A camera roll<br>isn't the <em>whole story.</em></h2>
-        <p>Map it. Write it. Photograph it. RoamTrip brings your route, journal and gallery back together so the trip still has a shape after it ends.</p>
+        <p>Map it. Write it. Photograph it. RoamTrip brings your route, journal notes, and gallery back together — then lets you preview and order a print-ready A5 hardcover or softcover Trip Book.</p>
         <div class="memory-equation">
           <span>MAP</span><b>+</b><span>JOURNAL</span><b>+</b><span>GALLERY</span><b>=</b><strong>TRIP BOOK</strong>
+        </div>
+        <div class="book-spec reveal">
+          <span class="micro orange">PRINT ON DEMAND</span>
+          <p>Choose which days, routes, notes, and photos go in. Preview the print-ready A5 PDF inside the app and order a physical hardcover or softcover copy delivered to your door.</p>
         </div>
       </div>
       <div class="memory-stage reveal">
         <figure class="phone memory-albums"><img src="assets/albums.jpg" alt="RoamTrip Albums screen with trip photo collections"></figure>
-        <figure class="phone memory-book"><img src="assets/trip-book.jpg" alt="RoamTrip past trip timeline with order print book option"></figure>
-        <div class="print-note"><span>PAST TRIPS</span><strong>Worth revisiting.</strong></div>
+        <figure class="phone memory-book"><img src="assets/trip-memory.jpg" alt="RoamTrip Trip Memory screen combining Trip Map, Journal and Gallery into a Trip Book"></figure>
+        <div class="print-note"><span>A5 HARDCOVER &amp; SOFTCOVER</span><strong>Hold the journey in your hands.</strong></div>
       </div>
+    </section>
+
+    <section class="plans-section" id="plans">
+      <div class="plans-head reveal">
+        <p class="section-no">05 / SIMPLE ACCESS</p>
+        <h2 class="display">Free to start.<br><em>Pro when you want the edge.</em></h2>
+        <p>Plan full trips, track flights, check golden hour, and journal completely free. Upgrade to RoamTrip Pro inside the App Store or Google Play whenever you want advanced photography and intelligence tools.</p>
+      </div>
+      <div class="plans-grid">
+        <article class="plan-card plan-free reveal">
+          <div class="plan-top">
+            <span class="micro">EVERYDAY TRAVELLER</span>
+            <h3>RoamTrip Free</h3>
+            <p class="plan-price"><strong>Free</strong><span>on iOS &amp; Android</span></p>
+          </div>
+          <ul>
+            <li>Full trip planning, satellite maps &amp; packing templates</li>
+            <li>Live flight status, gate &amp; check-in alerts</li>
+            <li>Weather forecasts, golden &amp; blue hour times</li>
+            <li>Destination basics, currency converter &amp; offline audio phrases</li>
+            <li>Multi-currency expense tracking &amp; trip journal</li>
+            <li>Current-trip photo gallery &amp; logistics document vault</li>
+            <li>Share trips with companions (view access)</li>
+          </ul>
+          <a class="button button-dark plan-cta" href="#launch">Get Started Free</a>
+        </article>
+
+        <article class="plan-card plan-pro reveal">
+          <div class="plan-top">
+            <span class="micro orange">FOR PHOTOGRAPHERS &amp; POWER TRAVELLERS</span>
+            <h3>RoamTrip Pro</h3>
+            <p class="plan-price"><strong>Optional</strong><span>Monthly or Annual · Cancel anytime</span></p>
+          </div>
+          <ul>
+            <li><strong>RT-Frame</strong> — 24h sun &amp; moon map arcs, shadow lines &amp; terrain line-of-sight</li>
+            <li><strong>RT-Smart</strong> — AI morning briefings, gear-aware photo tips &amp; Dream ideas</li>
+            <li><strong>Valley Mode</strong> — High-resolution ECMWF mountain &amp; elevation weather</li>
+            <li>Disaster &amp; area safety alerts + local Event Discovery</li>
+            <li>Separately locked Identity Vault for passports &amp; IDs</li>
+            <li>All-trip photo albums, crew collaboration &amp; PDF expense export</li>
+            <li>Unlimited email booking scans &amp; Web Scout sync</li>
+          </ul>
+          <a class="button button-orange plan-cta" href="#launch">Download &amp; Explore Pro</a>
+        </article>
+      </div>
+      <p class="plans-footnote reveal">Printed A5 Trip Books are ordered separately on demand. Subscriptions are managed directly through your Apple App Store or Google Play account.</p>
     </section>
 
     <section class="journey-strip">
@@ -242,36 +450,40 @@
     <section class="launch" id="launch">
       <div class="launch-inner reveal">
         <img src="assets/roamtrip-icon-dark.svg" class="launch-icon" alt="RoamTrip">
-        <p class="kicker orange">ROAMTRIP</p>
-        <h2 class="display pale">The trip is the point.</h2>
-        <p class="muted-light">RoamTrip is available on Android, with iPhone on the way.</p>
-        <div class="store-badges" aria-label="RoamTrip app availability">
-          <div class="store-badge store-live">
-            <span class="store-icon" aria-hidden="true">▶</span>
-            <span><small>AVAILABLE ON</small><strong>Google Play</strong></span>
-          </div>
-          <div class="store-badge store-soon">
-            <span class="apple-mark" aria-hidden="true">●</span>
-            <span><small>COMING SOON TO</small><strong>Apple</strong></span>
-          </div>
+        <div class="launch-live-tag">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>NOW AVAILABLE ON BOTH PLATFORMS</span>
         </div>
-        <a class="button button-orange launch-back" href="#top">Back to the beginning <span>↑</span></a>
+        <h2 class="display pale">The trip is the point.</h2>
+        <p class="muted-light launch-sub">RoamTrip is live on iPhone and Android. Download free today and build your next route in minutes.</p>
+        <div class="store-badges" aria-label="Download RoamTrip on iOS and Android">
+          <a class="store-badge store-live" href="https://apps.apple.com/app/roamtrip-travel-photo/id6818414227" target="_blank" rel="noopener noreferrer">
+            <svg class="store-svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+            <span><small>DOWNLOAD ON THE</small><strong>App Store</strong></span>
+          </a>
+          <a class="store-badge store-live" href="https://play.google.com/store/apps/details?id=com.wesmcgregor.roamtripmobile" target="_blank" rel="noopener noreferrer">
+            <svg class="store-svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg>
+            <span><small>GET IT ON</small><strong>Google Play</strong></span>
+          </a>
+        </div>
+        <p class="launch-meta">iOS 15.1+ &amp; Android · Free to start · Made in Adelaide, South Australia</p>
+        <a class="button button-ghost launch-back" href="#top">Back to the beginning <span>↑</span></a>
       </div>
       <p class="launch-coords">ADELAIDE · 34.9285° S / 138.6007° E</p>
     </section>
   </main>
 
-  <section class="portal-strip" aria-label="RoamTrip portal access">
+  <section class="portal-strip" aria-label="RoamTrip web tools">
     <div class="portal-strip-copy">
-      <span class="micro">ALREADY USING ROAMTRIP?</span>
-      <strong>Your trip tools, one click away.</strong>
+      <span class="micro">COMPANION WEB TOOLS</span>
+      <strong>Scout on desktop. Shoot on mobile.</strong>
     </div>
     <div class="portal-strip-links">
       <a href="https://scout.roamtrip.mobile" target="_blank" rel="noopener noreferrer">
-        <span>ROAMTRIP SCOUT</span><b>Open Scout ↗</b>
+        <span>ROAMTRIP SCOUT · PHOTO LOCATION PLANNER</span><b>Open Web Scout ↗</b>
       </a>
       <a href="https://admin.roamtrip.mobile" target="_blank" rel="noopener noreferrer">
-        <span>ADMIN</span><b>Admin login ↗</b>
+        <span>OPERATOR CONSOLE</span><b>Admin login ↗</b>
       </a>
     </div>
   </section>
@@ -279,14 +491,16 @@
   <footer>
     <a class="brand footer-brand" href="#top"><img src="assets/roamtrip-icon-dark.svg" alt=""><span>RoamTrip</span></a>
     <div class="footer-copy">
-      <p>Travel intelligence, photography and memory — in one calm place.</p>
+      <p>Travel intelligence, photography, and memory — live on iOS &amp; Android.</p>
       <a class="footer-email" href="mailto:support@roamtrip.mobile">support@roamtrip.mobile</a>
     </div>
     <div class="footer-links" aria-label="Footer links">
-      <a href="privacy.html">Privacy</a>
-      <a href="mailto:support@roamtrip.mobile">Contact</a>
+      <a href="https://apps.apple.com/app/roamtrip-travel-photo/id6818414227" target="_blank" rel="noopener noreferrer">App Store</a>
+      <a href="https://play.google.com/store/apps/details?id=com.wesmcgregor.roamtripmobile" target="_blank" rel="noopener noreferrer">Google Play</a>
       <a href="https://scout.roamtrip.mobile" target="_blank" rel="noopener noreferrer">Scout</a>
-      <a href="https://admin.roamtrip.mobile" target="_blank" rel="noopener noreferrer">Admin</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="delete-account.html">Delete Account</a>
+      <a href="mailto:support@roamtrip.mobile">Contact</a>
     </div>
     <span class="footer-copyright">© 2026 ROAMTRIP</span>
   </footer>
